@@ -1,4 +1,4 @@
-# `>_` PRINCE BHOWMIK
+# `>_` MASTER PRINCE BHOWMIK
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Initializing+Developer+Profile...;Software+Developer+in+Progress;AI%2FML+%7C+Cloud+Computing+%7C+Full+Stack;Turning+Ideas+Into+Reality;Building.+Breaking.+Learning.+Repeating." alt="Typing SVG" />
