@@ -17,7 +17,7 @@
 ## `01 // WHOAMI`
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PrinceDeveloper-hub/PrinceDeveloper-hub/main/profile/prince.jpg" width="190" alt="Prince Bhowmick" />
+  <img src="prince.jpg" width="190" alt="Prince Bhowmick" />
 </div>
 
 ```bash
