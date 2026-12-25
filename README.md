@@ -1,167 +1,107 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020702,35:063B16,70:008F11,100:00FF41&text=PRINCE%20BHOWMIK&fontSize=46&fontColor=00FF41&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descSize=14&descAlignY=60&animation=twinkling_stars" width="100%" alt="Animated Matrix green header"/>
+  <img src="profile/prince.jpg" alt=" Master Prince Bhowmick" width="150" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2200&pause=650&color=00FF41&center=true&vCenter=true&width=720&lines=%3E+Initializing+developer+profile...;%3E+Building+ideas+into+real+products;%3E+Exploring+AI%2FML+%7C+Cloud+%7C+Full+Stack;%3E+Learn.+Build.+Debug.+Repeat._" alt="Animated terminal typing introduction"/>
+  # Master Prince Bhowmick
 
-<br/>
+  **BCA (Hons.) Student | Aspiring Software Developer | AI & Cloud Computing Enthusiast**
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=for-the-badge&logo=linux&logoColor=black" alt="System online"/>
-<img src="https://img.shields.io/badge/STATUS-LEARNING-00FF41?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Learning"/>
-<img src="https://img.shields.io/badge/MODE-BUILDING-00FF41?style=for-the-badge&logo=github&logoColor=black" alt="Building"/>
+  I enjoy building practical digital products, exploring emerging technologies, and learning through hands-on development.
+
+  [GitHub](https://github.com/PrinceDeveloper-hub) ·
+  [Email](mailto:princekolkata08@gmail.com)
 
 </div>
 
 ---
 
-## `01 // WHOAMI`
+## About
+
+I’m Master Prince Bhowmick, a BCA (Hons.) student interested in software development and the technologies shaping the future of computing.
+
+My current learning journey includes **Artificial Intelligence and Machine Learning, Cloud Computing, and Full-Stack Development**. I enjoy taking an idea from concept to implementation, understanding how each part works, and improving it through testing and iteration.
+
+- 🎓 Pursuing BCA (Hons.), with an academic focus that includes AI/ML and Google Cloud Computing.
+- 💻 Developing my skills in web technologies, programming, and software engineering.
+- 🚀 Building projects and exploring practical solutions to real-world problems.
+- 🏆 Participating in hackathons, innovation challenges, and collaborative projects.
+- 🤝 Open to learning opportunities and meaningful collaborations.
+
+## Technical Skills
+
+**Languages**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Frameworks and Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-555555?style=flat-square)
+
+**Databases and Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-Learning-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+## Areas of Interest
+
+- Artificial Intelligence and Machine Learning
+- Full-Stack Web Development
+- Cloud Computing
+- Software Engineering
+- UI/UX and Front-End Engineering
+- Problem Solving and Product Innovation
+
+## Selected Projects
+
+### [WryxHub](https://github.com/PrinceDeveloper-hub/WryxHub)
+An all-in-one communication platform concept focused on bringing communities, conversations, and collaborative work into one experience.
+
+### [WattNexa](https://github.com/PrinceDeveloper-hub/Watt-Nexa)
+An energy-monitoring project concept designed to make electricity usage easier to understand through a clear digital dashboard.
+
+> Explore my [GitHub repositories](https://github.com/PrinceDeveloper-hub?tab=repositories) to see more of my work.
+
+## GitHub Overview
 
 <div align="center">
+<<<<<<< HEAD
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PrinceDeveloper-hub&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrinceDeveloper-hub&layout=compact&hide_border=true" alt="Most used programming languages" />
+
+=======
   <img src="prince.jpg" width="190" alt="Prince Bhowmick" />
+>>>>>>> 8bee3ce96156becda8cb75a2d46380bdc48f4012
 </div>
 
-```bash
-┌──(prince㉿developer)-[~]
-└─$ whoami
+## Connect
 
-Name       : Master Prince Bhowmick
-Role       : Aspiring Software Developer
-Education  : BCA (Hons.)
-Interests  : AI/ML, Cloud, Full-Stack Development
-Focus      : Learning by building
-Location   : India
-```
+I’m always interested in connecting with developers, learning from others, and collaborating on thoughtful projects.
 
-Hey! I'm **Master Prince Bhowmick**, a BCA (Hons.) student passionate about technology, software development, and building solutions that solve real-world problems.
-
-I'm exploring **Artificial Intelligence, Machine Learning, Cloud Computing, and Full-Stack Development**. I enjoy experimenting with technologies, debugging problems, participating in hackathons, and turning ideas into useful digital products.
-
-> `Think like an engineer. Explore like a hacker. Build like a creator.`
-
-## `02 // DEVELOPER_PROFILE`
-
-```python
-class PrinceBhowmick:
-    def __init__(self):
-        self.role = "Aspiring Software Developer"
-        self.education = "BCA (Hons.)"
-        self.focus = [
-            "Artificial Intelligence & Machine Learning",
-            "Cloud Computing",
-            "Full-Stack Development",
-            "Software Engineering"
-        ]
-        self.motto = "Learn -> Build -> Debug -> Improve"
-
-    def current_status(self):
-        return "Always building. Always learning."
-
-me = PrinceBhowmick()
-print(me.current_status())
-```
-
-- 🎓 Pursuing BCA (Hons.) with an interest in AI/ML and Google Cloud.
-- 💻 Strengthening my software development and problem-solving skills.
-- 🔐 Exploring cybersecurity and ethical hacking.
-- 🚀 Building projects and experimenting with new technologies.
-- 🏆 Participating in hackathons and innovation challenges.
-- 🎨 Interested in modern UI/UX and interactive digital experiences.
-- 🤝 Open to collaborating on interesting projects and ideas.
-
-## `03 // TECH_ARMORY`
-
-**// Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark" alt="HTML, CSS, JavaScript and Python"/>
-</p>
-
-**// Frameworks & Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,laravel&theme=dark" alt="React, Node.js, Express and Laravel"/>
-</p>
-
-**// Databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mariadb&theme=dark" alt="MySQL and MariaDB"/>
-</p>
-
-**// Tools & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,gcp&theme=dark" alt="Git, GitHub, VS Code, Figma and Google Cloud"/>
-</p>
-
-## `04 // CURRENT_MISSIONS`
-
-```text
-[MISSION_01]  Improving full-stack development skills
-[MISSION_02]  Exploring Artificial Intelligence & ML
-[MISSION_03]  Learning Google Cloud technologies
-[MISSION_04]  Building useful and innovative projects
-[MISSION_05]  Participating in hackathons
-[MISSION_06]  Becoming a stronger problem solver
-
-STATUS: IN PROGRESS...
-```
-
-## `05 // SELECTED_PROJECTS`
-
-<div align="center">
-  <a href="https://github.com/PrinceDeveloper-hub/WryxHub">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PrinceDeveloper-hub&repo=WryxHub&theme=chartreuse-dark&hide_border=true&bg_color=050805&title_color=00FF41&icon_color=00FF41" alt="WryxHub repository card"/>
-  </a>
-  <a href="https://github.com/PrinceDeveloper-hub/Watt-Nexa">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PrinceDeveloper-hub&repo=Watt-Nexa&theme=chartreuse-dark&hide_border=true&bg_color=050805&title_color=00FF41&icon_color=00FF41" alt="WattNexa repository card"/>
-  </a>
-  <a href="https://github.com/Trishit6/Share_Lab">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Trishit6&repo=Share_Lab&theme=chartreuse-dark&hide_border=true&bg_color=050805&title_color=00FF41&icon_color=00FF41" alt="ShareLab repository card"/>
-  </a>
-  <a href="https://github.com/Trishit6/hotel-erp">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Trishit6&repo=hotel-erp&theme=chartreuse-dark&hide_border=true&bg_color=050805&title_color=00FF41&icon_color=00FF41" alt="RIVR Hotel ERP repository card"/>
-  </a>
-</div>
-
-## `06 // GITHUB_INTELLIGENCE`
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PrinceDeveloper-hub&show_icons=true&include_all_commits=true&theme=chartreuse-dark&hide_border=true&bg_color=050805&title_color=00FF41&icon_color=00FF41&text_color=E6F4E8" height="165" alt="GitHub statistics"/>
-  <img src="https://streak-stats.demolab.com?user=PrinceDeveloper-hub&theme=chartreuse-dark&hide_border=true&background=050805&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=E6F4E8&dates=9DB5A0" height="165" alt="GitHub contribution streak"/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrinceDeveloper-hub&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050805&title_color=00FF41&text_color=E6F4E8" height="150" alt="Most used programming languages"/>
-</div>
-
-## `07 // CONTRIBUTION_MATRIX`
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/PrinceDeveloper-hub/PrinceDeveloper-hub/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
-</div>
-
-## `08 // ACHIEVEMENTS`
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=PrinceDeveloper-hub&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" alt="GitHub profile trophies"/>
-</div>
-
-## `09 // ESTABLISH_CONNECTION`
-
-<div align="center">
-  <a href="https://github.com/PrinceDeveloper-hub">
-    <img src="https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
-  </a>
-  <a href="https://linkedin.com/in/Master%20Prince%20Bhowmick">
-    <img src="https://img.shields.io/badge/LINKEDIN-00FF41?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:princekolkata08@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-00FF41?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
-  </a>
-</div>
+- **GitHub:** [PrinceDeveloper-hub](https://github.com/PrinceDeveloper-hub)
+- **Email:** [princekolkata08@gmail.com](mailto:princekolkata08@gmail.com)
+- **LinkedIn:** Add your direct LinkedIn profile URL here.
 
 ---
 
 <div align="center">
+<<<<<<< HEAD
+  <sub>Learning continuously. Building thoughtfully. Improving every day.</sub>
+</div>
+=======
 
 <img src="https://komarev.com/ghpvc/?username=PrinceDeveloper-hub&label=PROFILE+VISITORS&color=00FF41&style=for-the-badge" alt="Profile visitor count"/>
 
